@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Rudra Sharma | Advertising Strategist | 300+ Campaigns</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Open Graph / Social Media Thumbnail (1024x1024) -->
+    <meta property="og:title" content="Rudra Sharma | Advertising Strategist">
+    <meta property="og:description" content="300+ campaigns | 15+ verticals | Data-driven advertising strategist | Real results from real campaigns">
+    <meta property="og:image" content="https://placehold.co/1024x1024/001d3d/ffffff?text=Rudra+Sharma+Portfolio">
+    <meta property="og:image:width" content="1024">
+    <meta property="og:image:height" content="1024">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="description" content="Rudra Sharma - Advertising Strategist with 300+ successful campaigns across 15+ business verticals worldwide including India, USA, Canada, Europe.">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #ffffff;
+            color: #000000;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            line-height: 1.5;
+            transition: background-color 0.5s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        }
+
+        /* Scroll-driven background color states */
+        body[data-bg-state="dark"] {
+            background-color: #f8faff;
+        }
+        body[data-bg-state="darker"] {
+            background-color: #f0f4fe;
+        }
+        body[data-bg-state="deep"] {
+            background-color: #e9effa;
+        }
+
+        /* Preloader */
+        .preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #ffffff;
+            z-index: 10000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            transition: opacity 0.4s ease-out, visibility 0.4s ease-out;
+        }
+        .preloader.hide {
+            opacity: 0;
+            visibility: hidden;
+        }
+        .preloader .spinner {
+            width: 48px;
+            height: 48px;
+            border: 4px solid #e2e8f0;
+            border-top: 4px solid #14171d;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .preloader-text {
+            margin-top: 20px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            font-size: 0.8rem;
+            color: #212630;
+            text-transform: uppercase;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            position: fixed;
+            width: 92%;
+            max-width: 1400px;
+            left: 0;
+            right: 0;
+            margin: 0 auto;
+            top: 20px;
+            border-radius: 60px;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(14px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02), 0 1px 2px rgba(0, 0, 0, 0.03);
+            z-index: 999;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+        }
+        nav.scrolled {
+            top: 0;
+            border-radius: 0 0 28px 28px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.98);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+        }
+        nav.hidden {
+            transform: translateY(-120%);
+        }
+        .logo {
+            font-size: 1.7rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, #001d3d, #0055ff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .nav-links {
+            display: flex;
+            gap: 36px;
+        }
+        .nav-links a {
+            color: #1e293b;
+            text-decoration: none;
+            font-weight: 550;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            transition: 0.2s;
+            position: relative;
+        }
+        .nav-links a:hover {
+            color: #0055ff;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #0055ff;
+            transition: width 0.25s;
+        }
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 140px 5% 70px;
+        }
+
+        /* Intro Section */
+        .intro-section {
+            margin-bottom: 110px;
+            min-height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .hello-world {
+            font-size: 1rem;
+            color: #0055ff;
+            margin-bottom: 24px;
+            letter-spacing: 4px;
+            font-weight: 500;
+            text-transform: uppercase;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .hello-world.reveal {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .intro-text {
+            font-size: clamp(2.5rem, 6vw, 5rem);
+            font-weight: 800;
+            line-height: 1.15;
+            color: #001d3d;
+        }
+        .intro-text .line {
+            display: block;
+            overflow: hidden;
+        }
+        .intro-text .line span {
+            display: inline-block;
+            opacity: 0;
+            transform: translateY(100%);
+            transition: transform 0.7s cubic-bezier(0.2, 0.9, 0.4, 1.1), opacity 0.5s ease;
+        }
+        .intro-text .line.reveal span {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .section-title {
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            color: #0055ff;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            border-left: 3px solid #0055ff;
+            padding-left: 14px;
+        }
+
+        /* About Section */
+        .about-section {
+            display: flex;
+            gap: 50px;
+            margin-bottom: 110px;
+            align-items: center;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.9s ease, transform 0.9s ease;
+        }
+        .about-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .profile-image {
+            width: 320px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 24px;
+            box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.1);
+            border: 1px solid #eef2ff;
+        }
+        .name {
+            font-size: 2.7rem;
+            font-weight: 800;
+            color: #001d3d;
+            margin-bottom: 8px;
+        }
+        .title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #0055ff;
+            letter-spacing: 1px;
+        }
+        .age {
+            color: #475569;
+            margin-top: 6px;
+            font-weight: 500;
+        }
+        .about-text {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #1e293b;
+            margin: 24px 0;
+        }
+        .download-btn {
+            background: transparent;
+            color: #001d3d;
+            border: 2px solid #0055ff;
+            padding: 12px 32px;
+            border-radius: 40px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: 0.25s;
+            text-transform: uppercase;
+        }
+        .download-btn:hover {
+            background: #0055ff;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .badge-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 20px 0 30px;
+        }
+        .premium-badge {
+            background: #f1f5f9;
+            padding: 6px 16px;
+            border-radius: 40px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: #0055ff;
+            border: 1px solid #e2e8f0;
+        }
+        .skills-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 50px;
+        }
+        .skill-tag {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            padding: 8px 22px;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #0f172a;
+        }
+        .experience-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+        .experience-item {
+            padding-left: 28px;
+            position: relative;
+        }
+        .experience-item::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 8px;
+            width: 10px;
+            height: 10px;
+            background: #0055ff;
+            border-radius: 50%;
+        }
+        .experience-item::after {
+            content: '';
+            position: absolute;
+            left: 4px;
+            top: 24px;
+            bottom: -30px;
+            width: 1.5px;
+            background: #cbd5e1;
+        }
+        .experience-item:last-child::after {
+            display: none;
+        }
+        .experience-category {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #001d3d;
+        }
+        .experience-company {
+            font-weight: 600;
+            color: #0055ff;
+            margin: 6px 0 12px;
+        }
+        .experience-description {
+            color: #334155;
+            line-height: 1.6;
+            font-size: 0.9rem;
+        }
+
+        /* Works Section */
+        .works-section {
+            margin-bottom: 110px;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.9s ease, transform 0.9s ease;
+        }
+        .works-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .works-intro {
+            color: #334155;
+            margin-bottom: 32px;
+            max-width: 580px;
+        }
+        .work-categories {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+        .work-category {
+            background: #f1f5f9;
+            color: #1e293b;
+            border: none;
+            padding: 6px 20px;
+            border-radius: 40px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .work-category.active, .work-category:hover {
+            background: #0055ff;
+            color: white;
+        }
+        .work-projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+            gap: 32px;
+        }
+        /* SCROLL-DRIVEN BORDER GLOW - MODERN EFFECT */
+        .work-project {
+            background: #ffffff;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid #edf2f7;
+            transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+        }
+        /* Scroll-glow class added via Intersection Observer */
+        .work-project.scroll-glow {
+            border: 1px solid rgba(0, 85, 255, 0.4);
+            box-shadow: 0 0 0 2px rgba(0, 85, 255, 0.2), 0 20px 30px -12px rgba(0, 85, 255, 0.25);
+            transform: translateY(-4px);
+        }
+        .work-project:hover {
+            transform: translateY(-6px);
+            border-color: #0055ff40;
+            box-shadow: 0 22px 35px -18px rgba(0,85,255,0.3);
+        }
+        .project-image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .project-info {
+            padding: 20px;
+        }
+        .project-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            color: #001d3d;
+        }
+        .project-tags {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 12px;
+        }
+        .project-tag {
+            background: #eef2ff;
+            color: #0055ff;
+            font-size: 0.7rem;
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-weight: 600;
+        }
+        .project-description {
+            font-size: 0.85rem;
+            color: #334155;
+            line-height: 1.5;
+        }
+
+        /* SLIDE + FONT COLOR SHIFT (on scroll or hover) */
+        .slide-color-item {
+            transition: transform 0.6s cubic-bezier(0.2, 0.9, 0.4, 1.1), color 0.4s ease;
+            transform: translateX(0);
+        }
+        .slide-color-item.slide-active {
+            transform: translateX(12px);
+            color: #0055ff;
+        }
+
+        /* Modal */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(8px);
+            z-index: 10001;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        .modal-container {
+            background: #ffffff;
+            max-width: 550px;
+            width: 90%;
+            border-radius: 32px;
+            overflow: hidden;
+            transform: scale(0.95);
+            transition: transform 0.3s ease;
+            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.2);
+        }
+        .modal-overlay.active .modal-container {
+            transform: scale(1);
+        }
+        .modal-header {
+            background: #001d3d;
+            color: white;
+            padding: 20px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .modal-header h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        .modal-close {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 28px;
+            cursor: pointer;
+        }
+        .modal-body {
+            padding: 24px;
+        }
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin: 20px 0;
+        }
+        .metric-card {
+            background: #f8fafc;
+            border-radius: 20px;
+            padding: 14px;
+            text-align: center;
+            border: 1px solid #e2e8f0;
+        }
+        .metric-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #0055ff;
+            font-weight: 700;
+        }
+        .metric-value {
+            font-size: 1.7rem;
+            font-weight: 800;
+            color: #001d3d;
+            margin-top: 6px;
+        }
+        .metric-sub {
+            font-size: 0.7rem;
+            color: #475569;
+        }
+        .campaign-geo {
+            background: #eef2ff;
+            padding: 12px 16px;
+            border-radius: 20px;
+            margin: 16px 0;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        .modal-cta {
+            display: block;
+            background: #0055ff;
+            color: white;
+            text-align: center;
+            padding: 14px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            margin-top: 20px;
+            transition: 0.2s;
+        }
+        .modal-cta:hover {
+            background: #003fcc;
+            transform: translateY(-2px);
+        }
+
+        /* Contact */
+        .contact-section {
+            margin-bottom: 70px;
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.9s ease, transform 0.9s ease;
+        }
+        .contact-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .contact-heading {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #001d3d;
+            max-width: 800px;
+            line-height: 1.3;
+            margin-bottom: 48px;
+        }
+        .stage-number {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #0055ff;
+            letter-spacing: 2px;
+            margin-bottom: 16px;
+        }
+        .stage-item-title {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #0f172a;
+        }
+        .stage-item-description {
+            color: #334155;
+            margin: 6px 0 8px;
+        }
+        .stage-item-link {
+            color: #0055ff;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid transparent;
+            transition: 0.2s;
+        }
+        .stage-item-link:hover {
+            border-bottom-color: #0055ff;
+        }
+        .divider {
+            height: 1px;
+            background: #e2e8f0;
+            margin: 55px 0 30px;
+        }
+        .footer {
+            text-align: center;
+            color: #64748b;
+            font-size: 0.8rem;
+            padding-bottom: 20px;
+        }
+
+        @media (max-width: 900px) {
+            .about-section { flex-direction: column; text-align: center; }
+            .experience-grid { grid-template-columns: 1fr; }
+            .container { padding-top: 110px; }
+            nav { width: 94%; }
+            .nav-links { gap: 20px; }
+        }
+        @media (max-width: 640px) {
+            .nav-links { gap: 16px; }
+            .nav-links a { font-size: 0.7rem; }
+            .metrics-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div id="preloader" class="preloader">
+<script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.9.10/dist/dotlottie-wc.js" type="module"></script>
+<dotlottie-wc src="https://lottie.host/7aabd09a-a545-4f93-a85b-95a2f93853d0/6TexNIcgsY.lottie" stateMachineId="StateMachine1" style="width: 300px;height: 300px"></dotlottie-wc>
+</div>
+
+<nav id="navbar">
+    <div class="logo"></div>
+    <div class="nav-links">
+        <a href="#intro">INTRO</a>
+        <a href="#about">ABOUT</a>
+        <a href="#expertise">EXPERTISE</a>
+        <a href="#works">WORKS</a>
+        <a href="#contact">SAY HELLO</a>
+    </div>
+</nav>
+
+<main class="container">
+    <section id="intro" class="intro-section">
+        <div class="hello-world">WELCOME TO MY PORTFOLIO</div>
+        <h1 class="intro-text">
+            <div class="line"><span>Results speak. Everything else is noise.</span></div>
+    </section>
+
+    <section id="about" class="about-section">
+        <img src="https://placehold.co/500x600/f0f4ff/1e293b?text=Rudra+Sharma" alt="Rudra Sharma" class="profile-image" loading="eager">
+        <div class="about-content">
+            <div class="section-title">About</div>
+            <h2 class="name">Rudra Sharma</h2>
+            <div class="title">ADVERTISING STRATEGIST</div>
+            <div class="age">Age 17+ • 4.5+ years experience</div>
+            <p class="about-text">As an Advertising Strategist, I've served across Google, Meta, Taboola, Outbrain, WhatsApp, ad networks & publishers. 300+ successful campaigns across 15+ verticals worldwide including India, USA, Canada, Europe, and more.</p>
+            <button class="download-btn" onclick="window.open('www.linkedin.com/in/rudra-sharma-17758424b', '_blank')">LinkedIn</button>
+        </div>
+    </section>
+
+    <section id="expertise">
+        <div class="section-title">Expertise</div>
+        <div class="badge-container">
+            <span class="premium-badge">🏅 Top 1% performer</span>
+            <span class="premium-badge">📈 300+ campaigns</span>
+            <span class="premium-badge">🌍 15+ verticals</span>
+            <span class="premium-badge">⚡ Data-driven ROI</span>
+            <span class="premium-badge">🎯 Award-winning ads</span>
+        </div>
+        <div class="skills-tags">
+            <div class="skill-tag">Advertising Campaigns</div>
+            <div class="skill-tag">Branding Identity</div>
+            <div class="skill-tag">UI Design</div>
+            <div class="skill-tag">Creatives Design</div>
+            <div class="skill-tag">Web Development</div>
+        </div>
+        <div class="experience-grid">
+            <div class="experience-column">
+                <div class="experience-item slide-color-item"><div class="experience-category">Web Development Company</div><div class="experience-company">LionTech Ltd.</div><p class="experience-description">Increased client inquiries by 40% using LinkedIn & Google Search campaigns.</p></div>
+                <div class="experience-item slide-color-item"><div class="experience-category">Finance & Loans</div><div class="experience-company">Nerd Wallet, Allincu</div><p class="experience-description">Reduced cost-per-lead by 26% with A/B testing & Facebook Lead Ads.</p></div>
+                <div class="experience-item slide-color-item"><div class="experience-category">E-commerce & Apparels</div><div class="experience-company">Outfitory, Amerzon</div><p class="experience-description">Meta & Google Shopping drove 50% sales growth in 3 months.</p></div>
+            </div>
+            <div class="experience-column">
+                <div class="experience-item slide-color-item"><div class="experience-category">Local Business</div><div class="experience-company">SigmaIT, Times Value School</div><p class="experience-description">Hyperlocal campaigns across UP, Lucknow with 2.78x+ ROAS.</p></div>
+                <div class="experience-item slide-color-item"><div class="experience-category">Service Industry</div><div class="experience-company">Fridge Service, Chandelier Clean</div><p class="experience-description">Mumbai-based service campaigns with 4.23x and 3.31x ROAS.</p></div>
+                <div class="experience-item slide-color-item"><div class="experience-category">Legal & Healthcare</div><div class="experience-company">Divorce Lawyers, Ayurvedic</div><p class="experience-description">High-ticket client acquisition with 30k+ ticket size.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="works" class="works-section">
+        <div class="section-title">Works</div>
+        <p class="works-intro">Click any project to see real campaign metrics — CTR, ROAS, conversions & budget. (Local & Global Campaigns)</p>
+        <div class="work-categories">
+            <div class="work-category active" data-filter="all">All</div>
+            <div class="work-category" data-filter="local">Local India</div>
+            <div class="work-category" data-filter="global">Global</div>
+            <div class="work-category" data-filter="crypto">Crypto</div>
+            <div class="work-category" data-filter="enterprise">Enterprise</div>
+        </div>
+        <div class="work-projects" id="projectsGrid"></div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2 class="contact-heading">Let's connect — collaboration or a conversation about ads, tech & art.</h2>
+        <div class="stage-number">SAY HELLO</div>
+        <div class="stage-item"><div class="stage-item-title">MAIL</div><p class="stage-item-description">rudrasharma4357@gmail.com</p><a href="mailto:rudrasharma4357@gmail.com" class="stage-item-link">Send Email →</a></div>
+        <div class="stage-item"><div class="stage-item-title">CONTACT</div><p class="stage-item-description">+91 8917001605</p><a href="tel:+918917001605" class="stage-item-link">Call Now →</a></div>
+        <div class="divider"></div>
+        <div class="footer">© 2025 Rudra Sharma — All insights reserved.</div>
+    </section>
+</main>
+
+<div id="projectModal" class="modal-overlay">
+    <div class="modal-container">
+        <div class="modal-header">
+            <h3 id="modalTitle">Campaign Name</h3>
+            <button class="modal-close" id="closeModalBtn">&times;</button>
+        </div>
+        <div class="modal-body" id="modalBody"></div>
+    </div>
+</div>
+
+<script>
+    (function() {
+        // Preloader
+        const preloader = document.getElementById('preloader');
+        let startTime = Date.now();
+        window.addEventListener('load', () => {
+            const elapsed = Date.now() - startTime;
+            const minDisplay = 1200;
+            const delay = Math.max(0, minDisplay - elapsed);
+            setTimeout(() => {
+                if(preloader) {
+                    preloader.classList.add('hide');
+                    setTimeout(() => { if(preloader) preloader.style.display = 'none'; }, 400);
+                }
+            }, delay);
+        });
+
+        // Navbar scroll
+        const nav = document.getElementById('navbar');
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const current = window.scrollY;
+            if(current > 60) nav.classList.add('scrolled');
+            else nav.classList.remove('scrolled');
+            if(current > 80 && current > lastScroll) nav.classList.add('hidden');
+            else if(current < lastScroll) nav.classList.remove('hidden');
+            lastScroll = current;
+        });
+
+        // Smooth anchor
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId === "#") return;
+                const targetEl = document.querySelector(targetId);
+                if(targetEl) targetEl.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        // ========== 1. SCROLL-TRIGGERED BACKGROUND COLOR CHANGE (Intersection Observer) ==========
+        const bgSections = document.querySelectorAll('#about, #expertise, #works, #contact');
+        const bodyEl = document.body;
+        const bgObserver = new IntersectionObserver((entries) => {
+            let maxRatio = 0;
+            let activeId = '';
+            entries.forEach(entry => {
+                if(entry.intersectionRatio > maxRatio) {
+                    maxRatio = entry.intersectionRatio;
+                    activeId = entry.target.id;
+                }
+            });
+            if(maxRatio > 0.25) {
+                if(activeId === 'about') bodyEl.setAttribute('data-bg-state', 'dark');
+                else if(activeId === 'expertise') bodyEl.setAttribute('data-bg-state', 'darker');
+                else if(activeId === 'works') bodyEl.setAttribute('data-bg-state', 'deep');
+                else if(activeId === 'contact') bodyEl.setAttribute('data-bg-state', 'dark');
+                else bodyEl.setAttribute('data-bg-state', '');
+            }
+        }, { threshold: [0.1, 0.3, 0.6], rootMargin: "0px 0px -50px 0px" });
+        bgSections.forEach(sec => bgObserver.observe(sec));
+
+        // ========== 2. SCROLL-DRIVEN BORDER GLOW (Intersection Observer on project cards) ==========
+        function initScrollGlow() {
+            const projectCards = document.querySelectorAll('.work-project');
+            const glowObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if(entry.isIntersecting) {
+                        entry.target.classList.add('scroll-glow');
+                        // remove class after 1.2s for subtle pulse then keep border but we reset after animation
+                        setTimeout(() => {
+                            if(entry.target) entry.target.classList.remove('scroll-glow');
+                        }, 800);
+                    }
+                });
+            }, { threshold: 0.4, rootMargin: "0px 0px -20px 0px" });
+            projectCards.forEach(card => glowObserver.observe(card));
+        }
+
+        // ========== 3. SLIDE + FONT COLOR SHIFT on scroll (experience items) ==========
+        const slideItems = document.querySelectorAll('.slide-color-item');
+        const slideObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.classList.add('slide-active');
+                } else {
+                    entry.target.classList.remove('slide-active');
+                }
+            });
+        }, { threshold: 0.3 });
+        slideItems.forEach(item => slideObserver.observe(item));
+
+        // Observer for visibility reveals (existing)
+        const sectionsToReveal = document.querySelectorAll('.about-section, .works-section, .contact-section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if(entry.isIntersecting) entry.target.classList.add('visible'); });
+        }, { threshold: 0.2 });
+        sectionsToReveal.forEach(section => observer.observe(section));
+
+        // Intro animation
+        const helloElement = document.querySelector('.hello-world');
+        const introLines = document.querySelectorAll('.intro-text .line');
+        function revealIntroText() {
+            helloElement.classList.add('reveal');
+            introLines.forEach((line, idx) => { setTimeout(() => line.classList.add('reveal'), idx * 120); });
+        }
+        const introObserver = new IntersectionObserver((entries) => {
+            if(entries[0].isIntersecting && !helloElement.classList.contains('reveal')) revealIntroText();
+        }, { threshold: 0.3 });
+        const introSection = document.querySelector('#intro');
+        if(introSection) introObserver.observe(introSection);
+        if(introSection && window.scrollY < 200) revealIntroText();
+
+        // COMPLETE PROJECTS DATA - ALL 18 CAMPAIGNS
+        const projectsData = [
+            { title: "SigmaIT Software Designers", category: "local", tags: ["IT Firm", "Lead Gen", "Lucknow"], desc: "Website & App development leads campaign for Gomti Nagar based IT company. Forms & Direct Calls.", budget: "₹1,50,000", ctr: "3.2%", roas: "3.8x", conversions: "+185 qualified leads", geo: "Lucknow, Uttar Pradesh", img: "https://placehold.co/400x200/1e3a5f/ffffff?text=SigmaIT+Lucknow" },
+            { title: "Times Value School", category: "local", tags: ["Education", "Meta Ads", "Lucknow"], desc: "School admission campaign in Indira Nagar & 15km radius. Completed seat requirements successfully.", budget: "₹52,000/month", ctr: "4.1%", roas: "2.78x", conversions: "+126 enrollments", geo: "Indira Nagar, Lucknow", img: "https://placehold.co/400x200/2d5a7b/ffffff?text=Times+Value+School" },
+            { title: "Fridge Service Center", category: "local", tags: ["Appliance", "Call Center", "Mumbai"], desc: "Direct calls campaign for fridge repair service. Consistent performance over 1.2 years.", budget: "₹2,10,000", ctr: "5.3%", roas: "4.23x", conversions: "+1,842 service calls", geo: "Mumbai Only", img: "https://placehold.co/400x200/2c3e50/ffffff?text=Fridge+Service+Mumbai" },
+            { title: "Chandelier Cleaning Service", category: "local", tags: ["Startup", "Meta Leads", "Mumbai"], desc: "Scaling startup campaign with daily budget optimization. Still running successfully.", budget: "₹44,000", ctr: "4.8%", roas: "3.31x", conversions: "+1,522 leads", geo: "Mumbai", img: "https://placehold.co/400x200/1a2a3a/ffffff?text=Chandelier+Cleaning" },
+            { title: "Ayurvedic Medicine", category: "local", tags: ["E-commerce", "Shopify", "Meesho"], desc: "Herbalife product direct sale campaign on Shopify & Meesho platforms.", budget: "₹77,000", ctr: "2.9%", roas: "2.23x", conversions: "+200+ product sales", geo: "Lucknow (Pan India shipping)", img: "https://placehold.co/400x200/2d6a4f/ffffff?text=Ayurvedic+Wellness" },
+            { title: "Divorce Lawyers Chandigarh", category: "local", tags: ["Legal", "High Ticket", "Google Ads"], desc: "Qualified lead generation for legal practice with high-value clients.", budget: "₹1,20,000", ctr: "2.4%", roas: "8.75x", conversions: "+35 qualified leads (₹30k avg)", geo: "Chandigarh", img: "https://placehold.co/400x200/4a2c2c/ffffff?text=Divorce+Lawyers" },
+            { title: "Sahu City Pearl", category: "local", tags: ["Real Estate", "High Ticket", "Lucknow"], desc: "Real estate lead generation campaign for luxury property project. Premium targeting.", budget: "₹1,20,000", ctr: "2.3%", roas: "6.8x", conversions: "177 Raw Leads | 31 Qualified", geo: "Lucknow", img: "https://placehold.co/400x200/1a3a4a/ffffff?text=Sahu+City+Pearl" },
+            { title: "Kusum Vidya Dimension", category: "local", tags: ["Coaching", "Education", "Lucknow"], desc: "Small coaching centre admission campaign with high conversion rate and ROI.", budget: "₹37,000", ctr: "4.7%", roas: "4.2x", conversions: "+23 admissions", geo: "Lucknow", img: "https://placehold.co/400x200/2a5a3a/ffffff?text=Kusum+Vidya" },
+            { title: "Advertorial Experts", category: "Global", tags: ["Portfolio", "Showcase", "Various"], desc: "Global ad network delivering convertible traffic.", budget: "$6,500", ctr: "2-5%", roas: "3x-8x", conversions: "12M+ Impressions", geo: "Global", img: "https://placehold.co/400x200/0055ff/ffffff?text=Advertorial+Experts" },
+            { title: "Ohplay.club", category: "global", tags: ["Crypto", "Multi-geo"], desc: "Multi-geo campaign across Canada, USA, Germany, India with CPC/CPA model.", budget: "$1,200", ctr: "2.8%", roas: "3.2x", conversions: "+1,240 leads", geo: "North America + Europe + India", img: "https://placehold.co/400x200/1e293b/ffffff?text=Ohplay+Crypto" },
+            { title: "Kuracrypto.club", category: "global", tags: ["Crypto", "Japan"], desc: "Awareness campaign targeting Japanese crypto enthusiasts.", budget: "$2,500", ctr: "3.1%", roas: "4.0x", conversions: "+890 signups", geo: "Japan", img: "https://placehold.co/400x200/0f172a/ffffff?text=Kuracrypto" },
+            { title: "PDF2Magic.com", category: "global", tags: ["SaaS", "B2B"], desc: "Global traffic & freemium conversions for PDF tool.", budget: "$5,200", ctr: "2.4%", roas: "3.8x", conversions: "+2,100 premium trials", geo: "USA, UK, Canada, Australia", img: "https://placehold.co/400x200/2c3e50/ffffff?text=PDF2Magic" },
+            { title: "NerdWallet Campaign", category: "global", tags: ["Finance", "Lead Gen"], desc: "Payday loan campaign with high-intent submissions.", budget: "$780", ctr: "4.2%", roas: "5.1x", conversions: "+320 qualified leads", geo: "United States", img: "https://placehold.co/400x200/1e293b/ffffff?text=NerdWallet" },
+            { title: "Zippy News", category: "global", tags: ["News", "Programmatic"], desc: "Programmatic news campaign for brand awareness.", budget: "$350", ctr: "1.9%", roas: "2.5x", conversions: "+55k clicks", geo: "USA, India", img: "https://placehold.co/400x200/334155/ffffff?text=Zippy+News" },
+            { title: "Outfitory Ltd.", category: "global", tags: ["Fashion", "E-commerce"], desc: "E-commerce retargeting & dynamic product ads.", budget: "$500", ctr: "3.5%", roas: "4.7x", conversions: "+420 purchases", geo: "USA, India", img: "https://placehold.co/400x200/0f172a/ffffff?text=Outfitory" },
+            { title: "Myflot.com", category: "global", tags: ["Fintech", "Lending"], desc: "Personalized loan offers using predictive analytics.", budget: "$2,100", ctr: "2.9%", roas: "3.9x", conversions: "+1,050 loan apps", geo: "Europe, USA", img: "https://placehold.co/400x200/2d3e50/ffffff?text=Myflot" },
+            { title: "BETWINNER", category: "global", tags: ["Igaming", "Sports"], desc: "High-intent campaigns for sports betting in India.", budget: "$3,800", ctr: "3.3%", roas: "4.4x", conversions: "+2,800 deposits", geo: "India", img: "https://placehold.co/400x200/1e2a3a/ffffff?text=Betwinner" },
+            { title: "More Success Stories", category: "global", tags: ["Portfolio", "Showcase", "Various"], desc: "Many more successful campaigns across real estate, healthcare, e-commerce and more verticals.", budget: "Various", ctr: "12-35.7%", roas: "2-5x", conversions: "+12M impressions", geo: "Pan India", img: "https://placehold.co/400x200/f8fafc/0055ff?text=More+Projects" }
+        ];
+
+        const projectsGrid = document.getElementById('projectsGrid');
+        
+        function renderProjects(filter = "all") {
+            const filtered = projectsData.filter(p => filter === "all" || p.category === filter);
+            projectsGrid.innerHTML = filtered.map((proj, idx) => `
+                <div class="work-project" data-category="${proj.category}" data-project-index="${idx}">
+                    <img src="${proj.img}" class="project-image" alt="${proj.title}" loading="lazy">
+                    <div class="project-info">
+                        <div class="project-tags">${proj.tags.map(t => `<span class="project-tag">${t}</span>`).join('')}</div>
+                        <div class="project-title">${proj.title}</div>
+                        <p class="project-description">${proj.desc.substring(0, 80)}${proj.desc.length > 80 ? '...' : ''}</p>
+                    </div>
+                </div>
+            `).join('');
+            attachProjectClickListeners();
+            initScrollGlow(); // re-attach border glow after dynamic render
+        }
+
+        function attachProjectClickListeners() {
+            document.querySelectorAll('.work-project').forEach(card => {
+                card.addEventListener('click', (e) => {
+                    const idx = parseInt(card.getAttribute('data-project-index'));
+                    if (!isNaN(idx) && projectsData[idx]) openModal(projectsData[idx]);
+                });
+            });
+        }
+
+        const modalOverlay = document.getElementById('projectModal');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalBody = document.getElementById('modalBody');
+        const closeModalBtn = document.getElementById('closeModalBtn');
+
+        function openModal(project) {
+            modalTitle.innerText = project.title;
+            modalBody.innerHTML = `
+                <p style="margin-bottom:10px; line-height:1.6">${project.desc}</p>
+                <div class="metrics-grid">
+                    <div class="metric-card"><div class="metric-label">TOTAL SPEND</div><div class="metric-value">${project.budget}</div><div class="metric-sub">Ad Budget</div></div>
+                    <div class="metric-card"><div class="metric-label">CTR</div><div class="metric-value">${project.ctr}</div><div class="metric-sub">Click-through rate</div></div>
+                    <div class="metric-card"><div class="metric-label">ROAS</div><div class="metric-value">${project.roas}</div><div class="metric-sub">Return on ad spend</div></div>
+                    <div class="metric-card"><div class="metric-label">CONVERSIONS</div><div class="metric-value">${project.conversions}</div><div class="metric-sub">Leads/Sales/Signups</div></div>
+                </div>
+                <div class="campaign-geo">📍 Target Location: ${project.geo}</div>
+                <a href="#contact" class="modal-cta" id="modalContactCta">🚀 Want similar results for your business? Let's talk →</a>
+            `;
+            modalOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            
+            const ctaLink = document.getElementById('modalContactCta');
+            if(ctaLink) {
+                ctaLink.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    modalOverlay.classList.remove('active');
+                    document.body.style.overflow = '';
+                    document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' });
+                });
+            }
+        }
+
+        function closeModal() {
+            modalOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+        
+        closeModalBtn.addEventListener('click', closeModal);
+        modalOverlay.addEventListener('click', (e) => { if(e.target === modalOverlay) closeModal(); });
+
+        const filterBtns = document.querySelectorAll('.work-category');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const filterValue = btn.getAttribute('data-filter');
+                renderProjects(filterValue);
+            });
+        });
+        
+        renderProjects("all");
+    })();
+</script>
+</body>
+</html>
